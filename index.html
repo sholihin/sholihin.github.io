@@ -6,45 +6,51 @@
   <title>Sholihin — Laravel &amp; Node.js Bug Fixer</title>
   <meta name="description" content="Senior backend developer and bug fixer. I find the root cause of bugs in Laravel, PHP, MySQL and Node.js apps, fix them cleanly, add a test, and explain the fix in plain English.">
   <meta name="author" content="Sholihin">
-  <meta name="theme-color" content="#f6f2ea">
+  <meta name="theme-color" content="#0a101c">
   <meta name="google" content="notranslate">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Sholihin — Laravel &amp; Node.js Bug Fixer">
-  <meta property="og:description" content="Your app is broken? I find the real cause and fix it properly. Laravel, PHP, MySQL, Node.js. Fixed price agreed first, tested fix, plain-English handover.">
+  <meta property="og:description" content="App broken? I find the real cause, then fix it properly. Laravel, PHP, MySQL, Node.js. Fixed price agreed first, tested fix, plain-English handover.">
+  <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="alternate" hreflang="en" href="https://sholihin.github.io/">
   <link rel="alternate" hreflang="id" href="https://sholihin.github.io/id/">
   <link rel="preload" href="assets/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="preload" href="assets/fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    /* Pasang tema tersimpan sebelum halaman dilukis, biar tidak berkedip. */
+    (function () { try { var t = localStorage.getItem("sholihin-theme"); if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t); } catch (e) {} })();
+  </script>
+  <link rel="stylesheet" href="assets/css/bengkel.css">
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
 
   <!-- ===================== HEADER ===================== -->
-  <header class="site-header">
-    <div class="wrap header-inner">
+  <header class="topbar" data-header>
+    <div class="wrap topbar-inner">
       <a class="brand" href="#top" aria-label="Sholihin — back to top">
         <svg viewBox="0 0 64 64" aria-hidden="true">
-          <rect x="2" y="2" width="60" height="60" rx="15" fill="#12171d"/>
-          <rect x="2" y="2" width="60" height="60" rx="15" fill="none" stroke="#2b3540" stroke-width="1.5"/>
-          <g fill="none" stroke="#ffd479" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="2" width="60" height="60" rx="15" fill="#0a101c"/>
+          <rect x="2" y="2" width="60" height="60" rx="15" fill="none" stroke="#2a3b58" stroke-width="1.5"/>
+          <g fill="none" stroke="#b9f26b" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
             <ellipse cx="32" cy="37" rx="10" ry="12.5"/>
             <path d="M32 24.5v25"/>
             <path d="M23 32l-8-5M41 32l8-5M21.5 41l-8 3M42.5 41l8 3M25 48.5l-5 6M39 48.5l5 6"/>
             <path d="M28 21.5l-3.5-7M36 21.5l3.5-7"/>
             <path d="M14 18l8 4.5M50 18l-8 4.5" opacity=".55"/>
           </g>
-          <circle cx="45" cy="45" r="8.5" fill="#12171d" stroke="#ffd479" stroke-width="2.6"/>
-          <path d="M41 45.2l2.8 2.8 5-5.4" fill="none" stroke="#ffd479" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="45" cy="45" r="8.5" fill="#0a101c" stroke="#b9f26b" stroke-width="2.6"/>
+          <path d="M41 45.2l2.8 2.8 5-5.4" fill="none" stroke="#b9f26b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
-        <span class="brand-name">
+        <span class="brand-text">
           <strong data-site-text="name">Sholihin</strong>
-          <span>Bug fixer</span>
+          <span>bug workshop</span>
         </span>
       </a>
 
-      <nav class="site-nav" aria-label="Main navigation">
+      <nav class="nav" aria-label="Main navigation">
         <a href="#fix">What I fix</a>
         <a href="#process">How I work</a>
         <a href="#about">About</a>
@@ -52,7 +58,17 @@
         <a href="#faq">FAQ</a>
       </nav>
 
-      <a class="btn btn-primary btn-sm header-cta" data-site-link="email" href="mailto:mohamad.sholihin.it@gmail.com?subject=Bug%20fix%20request">Tell me what's broken</a>
+      <div class="topbar-actions">
+        <div class="lang-switch" role="group" aria-label="Language / Bahasa">
+          <span class="is-active" aria-current="true">EN</span>
+          <a href="id/" hreflang="id" lang="id" title="Bahasa Indonesia">ID</a>
+        </div>
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch to light mode" title="Dark mode · click for light mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.6 12h2.2M19.2 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 14.6A8.4 8.4 0 0 1 9.4 3.8a8.4 8.4 0 1 0 10.8 10.8z"/></svg>
+        </button>
+        <a class="btn btn-lime btn-sm header-cta" data-site-link="email" href="mailto:mohamad.sholihin.it@gmail.com?subject=Bug%20fix%20request">Tell me what's broken</a>
+      </div>
     </div>
   </header>
 
@@ -62,99 +78,69 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow">Senior backend developer · Bug fixer</p>
-          <h1>Your app is broken. I find the real cause — and fix it <em class="hl">properly.</em></h1>
-          <p class="hero-sub">I'm <strong data-site-text="name">Sholihin</strong>. I track down bugs in <strong>Laravel, PHP, MySQL and Node.js</strong> apps — slow pages, 500 errors, memory leaks, broken checkouts — fix them cleanly, add a test so they stay fixed, and explain what happened in plain English.</p>
+          <p class="eyebrow">Senior backend developer · Bug fixer · Indonesia</p>
+          <h1>App broken? I find the real cause — then <em class="hl">fix it properly.</em></h1>
+          <p class="hero-sub">I'm <strong data-site-text="name">Sholihin</strong>. I fix bugs in <strong>Laravel, PHP, MySQL and Node.js</strong> apps — slow pages, 500 errors, memory leaks, broken checkouts — cleanly, with a test so the same bug can't come back. And I explain it in plain English.</p>
 
           <div class="hero-cta">
-            <a class="btn btn-primary" data-site-link="email" href="mailto:mohamad.sholihin.it@gmail.com?subject=Bug%20fix%20request">
+            <a class="btn btn-lime" data-site-link="email" href="mailto:mohamad.sholihin.it@gmail.com?subject=Bug%20fix%20request">
               Tell me what's broken
               <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </a>
             <a class="btn btn-ghost" href="#process">See how I work</a>
           </div>
-          <p class="hero-note"><span class="pulse-dot" aria-hidden="true"></span> Reply within 12 hours · Working evenings in WIB (UTC+7)</p>
+          <p class="hero-note"><span class="pulse" aria-hidden="true"></span> Reply within 12 hours · Working evenings WIB (UTC+7)</p>
         </div>
 
-        <!-- Example tickets (illustrations of typical work, not client jobs) -->
-        <div class="ticket-wrap" data-reveal>
-          <div class="ticket" data-ticket-slider tabindex="0" role="region" aria-roledescription="carousel" aria-label="Example bug tickets that show how I diagnose and fix problems">
-            <div class="ticket-top">
-              <span class="ticket-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-              <span>typical-ticket.md</span>
-              <span class="ticket-count" data-ticket-count>01 / 03</span>
-            </div>
-
-            <div class="ticket-slides">
-              <article class="ticket-slide is-active" aria-hidden="false">
-                <div class="ticket-meta">
-                  <span class="chip chip-amber">Slow page</span>
-                  <span class="chip chip-plain">Laravel · MySQL</span>
-                </div>
-                <p class="ticket-title">“Customers” page takes six seconds to load</p>
-                <div class="field">
-                  <div class="field-label">Root cause</div>
-                  <p class="field-text">One query loads the customers, then one more runs for every single row — 480 rows means 481 queries for one page.</p>
-                </div>
-                <div class="field">
-                  <div class="field-label">Fix</div>
-                  <p class="field-text">Eager-load the relation, bring it down to 2 queries, and add an index on <code>orders.customer_id</code>.</p>
-                </div>
-                <div class="ticket-result">
-                  <span class="status">Fixed · test added</span>
-                  <span class="example-tag">Example ticket</span>
-                </div>
-              </article>
-
-              <article class="ticket-slide" aria-hidden="true">
-                <div class="ticket-meta">
-                  <span class="chip chip-blue">Memory leak</span>
-                  <span class="chip chip-plain">Node.js · API</span>
-                </div>
-                <p class="ticket-title">Node.js API crashes every few hours</p>
-                <div class="field">
-                  <div class="field-label">Root cause</div>
-                  <p class="field-text">Every export opens a stream and nothing closes it. Memory climbs until the process dies and restarts — usually at the worst possible time.</p>
-                </div>
-                <div class="field">
-                  <div class="field-label">Fix</div>
-                  <p class="field-text">Close the stream in a <code>finally</code> block, add a 24-hour memory check, and ship a regression test.</p>
-                </div>
-                <div class="ticket-result">
-                  <span class="status">Stable · test added</span>
-                  <span class="example-tag">Example ticket</span>
-                </div>
-              </article>
-
-              <article class="ticket-slide" aria-hidden="true">
-                <div class="ticket-meta">
-                  <span class="chip chip-red">500 error</span>
-                  <span class="chip chip-plain">Laravel · PHP</span>
-                </div>
-                <p class="ticket-title">Checkout returns 500 when a coupon is removed</p>
-                <div class="field">
-                  <div class="field-label">Root cause</div>
-                  <p class="field-text">After removal, a <code>null</code> value still reaches the discount calculator, which expects a coupon object. Nothing checks that it exists.</p>
-                </div>
-                <div class="field">
-                  <div class="field-label">Fix</div>
-                  <p class="field-text">A guard clause before the calculator, plus a regression test that follows the exact steps to reproduce.</p>
-                </div>
-                <div class="ticket-result">
-                  <span class="status">Fixed · test added</span>
-                  <span class="example-tag">Example ticket</span>
-                </div>
-              </article>
-            </div>
-
-            <div class="ticket-controls">
-              <button type="button" class="ticket-dot is-active" data-ticket-dot="0" aria-label="Show example ticket 1"></button>
-              <button type="button" class="ticket-dot" data-ticket-dot="1" aria-label="Show example ticket 2"></button>
-              <button type="button" class="ticket-dot" data-ticket-dot="2" aria-label="Show example ticket 3"></button>
-              <span class="ticket-hint">Examples, not client work</span>
-            </div>
+        <!-- Service board: example tickets, not client work -->
+        <aside class="board" data-reveal aria-label="Example bug tickets and how I fix them">
+          <div class="board-bar">
+            <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="board-file">service-board.md</span>
+            <span class="board-tag">SAMPLE</span>
           </div>
-        </div>
+
+          <article class="job">
+            <div class="job-meta">
+              <span class="chip chip-amber">Slow page</span>
+              <span class="chip chip-plain">Laravel · MySQL</span>
+            </div>
+            <h2 class="job-title">“Customers” page takes 6 seconds to load</h2>
+            <dl class="job-detail">
+              <div><dt>Root cause</dt><dd>One query loads the customers, then one more runs for every single row — 480 rows means 481 queries for one page.</dd></div>
+              <div><dt>The fix</dt><dd>Eager-load the relation, bring it down to 2 queries, and add an index on <code>orders.customer_id</code>.</dd></div>
+            </dl>
+            <div class="job-foot"><span class="ok">Fixed · test added</span><span class="job-note">Example ticket</span></div>
+          </article>
+
+          <article class="job">
+            <div class="job-meta">
+              <span class="chip chip-cyan">Memory leak</span>
+              <span class="chip chip-plain">Node.js · API</span>
+            </div>
+            <h2 class="job-title">Node.js API crashes every few hours</h2>
+            <dl class="job-detail">
+              <div><dt>Root cause</dt><dd>Every export opens a stream and nothing closes it. Memory climbs until the process dies and restarts — usually at the worst possible time.</dd></div>
+              <div><dt>The fix</dt><dd>Close the stream in a <code>finally</code> block, add a 24-hour memory check, and ship a regression test.</dd></div>
+            </dl>
+            <div class="job-foot"><span class="ok">Stable · test added</span><span class="job-note">Example ticket</span></div>
+          </article>
+
+          <article class="job">
+            <div class="job-meta">
+              <span class="chip chip-red">500 error</span>
+              <span class="chip chip-plain">Laravel · PHP</span>
+            </div>
+            <h2 class="job-title">Checkout returns 500 when a coupon is removed</h2>
+            <dl class="job-detail">
+              <div><dt>Root cause</dt><dd>After removal, a <code>null</code> value still reaches the discount calculator, which expects a coupon object. Nothing checks that it exists.</dd></div>
+              <div><dt>The fix</dt><dd>A guard clause before the calculator, plus a regression test that follows the exact steps to reproduce.</dd></div>
+            </dl>
+            <div class="job-foot"><span class="ok">Fixed · test added</span><span class="job-note">Example ticket</span></div>
+          </article>
+
+          <p class="board-foot">These are example tickets that show how I think — <strong>not client work</strong>.</p>
+        </aside>
       </div>
     </section>
 
@@ -164,7 +150,7 @@
         <div class="fact" role="listitem">
           <span class="fact-label">Based in</span>
           <strong>Indonesia · WIB (UTC+7)</strong>
-          <span class="fact-sub">Evenings here overlap with US mornings and EU afternoons.</span>
+          <span class="fact-sub">Evenings here overlap with afternoons in Europe and mornings in the US.</span>
         </div>
         <div class="fact" role="listitem">
           <span class="fact-label">First reply</span>
@@ -193,109 +179,110 @@
           <p class="lead">I work on existing apps that are misbehaving — not brand-new builds from scratch. If your app is on this list, I've probably seen your error before.</p>
         </div>
 
-        <div class="fix-grid" data-reveal>
-          <article class="fix-card">
-            <div class="fix-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4.2 17.5a9 9 0 1 1 15.6 0"/><path d="M12 14l4.2-5.2"/><circle cx="12" cy="14" r="1.5"/></svg>
+        <div class="fix-list" data-reveal>
+          <article class="fix-item">
+            <span class="fix-num" aria-hidden="true">01</span>
+            <div>
+              <h3>Slow pages &amp; N+1 queries</h3>
+              <p>Pages that take seconds to load, queries that fire hundreds of times, dashboards that time out as your data grows.</p>
+              <p class="fix-sym"><b>Usual suspects</b>N+1 queries · missing indexes · heavy exports · caching mistakes</p>
             </div>
-            <h3>Slow pages &amp; N+1 queries</h3>
-            <p>Pages that take seconds to load, queries that fire hundreds of times, dashboards that time out as your data grows.</p>
-            <p class="fix-sym"><b>Usual suspects</b>N+1 queries · missing indexes · heavy exports · caching mistakes</p>
           </article>
 
-          <article class="fix-card">
-            <div class="fix-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="14" rx="4.6" ry="5.6"/><path d="M12 8.4v11.2M7.4 12.2L3.8 10M16.6 12.2L20.2 10M6.8 16H3.2M17.2 16h3.6M8.4 19l-2.3 2.1M15.6 19l2.3 2.1M10.4 8.6L9 5.4M13.6 8.6L15 5.4"/></svg>
+          <article class="fix-item">
+            <span class="fix-num" aria-hidden="true">02</span>
+            <div>
+              <h3>Errors &amp; crashes (500s)</h3>
+              <p>A page or endpoint that fails only for some users, some records, or after a certain date. The stack trace points everywhere and nowhere.</p>
+              <p class="fix-sym"><b>Usual suspects</b>edge cases · null values · validation holes · failed jobs</p>
             </div>
-            <h3>Errors &amp; crashes (500s)</h3>
-            <p>A page or endpoint that fails only for some users, some records, or after a certain date. The stack trace points everywhere and nowhere.</p>
-            <p class="fix-sym"><b>Usual suspects</b>edge cases · null values · validation holes · failed jobs</p>
           </article>
 
-          <article class="fix-card">
-            <div class="fix-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8l8 4.6v9.2l-8 4.6-8-4.6V7.4z"/><path d="M7.4 13h2l1.5-3.6 2.2 6.2 1.4-2.6h2.1"/></svg>
+          <article class="fix-item">
+            <span class="fix-num" aria-hidden="true">03</span>
+            <div>
+              <h3>Node.js APIs &amp; memory leaks</h3>
+              <p>APIs that slow down, block, or restart themselves every few hours. Memory that climbs until the process dies.</p>
+              <p class="fix-sym"><b>Usual suspects</b>unclosed streams · blocked event loop · bad error handling · race conditions</p>
             </div>
-            <h3>Node.js APIs &amp; memory leaks</h3>
-            <p>APIs that slow down, block, or restart themselves every few hours. Memory that climbs until the process dies.</p>
-            <p class="fix-sym"><b>Usual suspects</b>unclosed streams · blocked event loop · bad error handling · race conditions</p>
           </article>
 
-          <article class="fix-card">
-            <div class="fix-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.6" rx="7.4" ry="2.9"/><path d="M4.6 5.6v6.2c0 1.6 3.3 2.9 7.4 2.9s7.4-1.3 7.4-2.9V5.6M4.6 11.8V18c0 1.6 3.3 2.9 7.4 2.9s7.4-1.3 7.4-2.9v-6.2"/></svg>
+          <article class="fix-item">
+            <span class="fix-num" aria-hidden="true">04</span>
+            <div>
+              <h3>Database &amp; MySQL</h3>
+              <p>Wrong or missing data, slow queries, deadlocks, migrations that break production. The bug is often in the data layer.</p>
+              <p class="fix-sym"><b>Usual suspects</b>slow-query analysis · indexes · joins · data consistency</p>
             </div>
-            <h3>Database &amp; MySQL</h3>
-            <p>Wrong or missing data, slow queries, deadlocks, migrations that break production. The bug is often in the data layer.</p>
-            <p class="fix-sym"><b>Usual suspects</b>slow-query analysis · indexes · joins · data consistency</p>
           </article>
 
-          <article class="fix-card">
-            <div class="fix-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10.2 13.8l3.6-3.6"/><path d="M11.4 7.2l1.8-1.8a3.6 3.6 0 0 1 5.1 5.1l-1.8 1.8M12.6 16.8l-1.8 1.8a3.6 3.6 0 0 1-5.1-5.1l1.8-1.8"/></svg>
+          <article class="fix-item">
+            <span class="fix-num" aria-hidden="true">05</span>
+            <div>
+              <h3>Integrations &amp; webhooks</h3>
+              <p>Payment callbacks that silently drop, third-party APIs that fail, duplicate records when a webhook fires twice.</p>
+              <p class="fix-sym"><b>Usual suspects</b>retries &amp; idempotency · signature checks · timeouts · logging</p>
             </div>
-            <h3>Integrations &amp; webhooks</h3>
-            <p>Payment callbacks that silently drop, third-party APIs that fail, duplicate records when a webhook fires twice.</p>
-            <p class="fix-sym"><b>Usual suspects</b>retries &amp; idempotency · signature checks · timeouts · logging</p>
           </article>
 
-          <article class="fix-card">
-            <div class="fix-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2.5"/><path d="M8 20.5h8M12 17v3.5M8.5 8.2L5.8 10.5l2.7 2.3M15.5 8.2l2.7 2.3-2.7 2.3"/></svg>
+          <article class="fix-item">
+            <span class="fix-num" aria-hidden="true">06</span>
+            <div>
+              <h3>Vue &amp; JavaScript front-end</h3>
+              <p>Forms that submit the wrong value, state that drifts out of sync, buttons that do nothing even though the API is fine.</p>
+              <p class="fix-sym"><b>Usual suspects</b>Vue state · forms &amp; validation · API glue · build issues</p>
             </div>
-            <h3>Vue &amp; JavaScript front-end</h3>
-            <p>Forms that submit the wrong value, state that drifts out of sync, buttons that do nothing even though the API is fine.</p>
-            <p class="fix-sym"><b>Usual suspects</b>Vue state · forms &amp; validation · API glue · build issues</p>
           </article>
         </div>
       </div>
     </section>
 
     <!-- ===================== 02 HOW I WORK ===================== -->
-    <section class="band-dark process" id="process">
+    <section class="band" id="process">
       <div class="wrap">
         <div class="section-head" data-reveal>
-          <p class="eyebrow eyebrow-light">02 — How I work</p>
+          <p class="eyebrow">02 — How I work</p>
           <h2>No guessing. No “should work now”.</h2>
           <p class="lead">A fix is only useful if you understand what happened. Every job follows the same four steps — whether it's a small fixed-price bug or a month of maintenance.</p>
         </div>
 
-        <div class="steps" data-reveal>
-          <div class="step">
-            <span class="step-num">STEP 01</span>
+        <ol class="steps" data-reveal>
+          <li class="step">
+            <span class="step-num">01</span>
             <h3>Reproduce it first</h3>
             <p>Before touching code, I reproduce the bug and confirm the trigger. Then you get a short message: what's wrong, what I'll change, and how long it should take.</p>
-          </div>
-          <div class="step">
-            <span class="step-num">STEP 02</span>
+          </li>
+          <li class="step">
+            <span class="step-num">02</span>
             <h3>Find the real cause</h3>
             <p>I trace the problem to its root, not to the first line that looks guilty. You hear what was actually broken before any fix is written.</p>
-          </div>
-          <div class="step">
-            <span class="step-num">STEP 03</span>
+          </li>
+          <li class="step">
+            <span class="step-num">03</span>
             <h3>Fix small, prove it</h3>
             <p>The fix goes in a separate branch with a focused diff. I add a test that fails before the fix and passes after it, so the same bug can't quietly return.</p>
-          </div>
-          <div class="step">
-            <span class="step-num">STEP 04</span>
+          </li>
+          <li class="step">
+            <span class="step-num">04</span>
             <h3>Explain it in plain words</h3>
             <p>You get a five-line summary you can forward to your team, your boss, or the next developer. No jargon dump, no “it works on my machine”.</p>
-          </div>
-        </div>
+          </li>
+        </ol>
 
-        <div class="summary" data-reveal>
-          <div class="summary-top">
-            <b>What you get back</b>
-            <span>Sample handover · fixed-price or hourly</span>
+        <div class="terminal" data-reveal>
+          <div class="terminal-bar">
+            <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="terminal-file">handover-summary.txt</span>
+            <span class="terminal-tag">sample</span>
           </div>
-          <div class="summary-body">
-            <p><span class="n">1</span><span class="k">What was broken:</span> checkout crashed when a coupon was removed</p>
-            <p><span class="n">2</span><span class="k">Root cause:</span> null value reached the discount calculator</p>
-            <p><span class="n">3</span><span class="k">What changed:</span> guard clause + regression test (PR #128)</p>
-            <p><span class="n">4</span><span class="k">How I tested:</span> new test fails before the fix, passes after</p>
-            <p><span class="n">5</span><span class="k">Also noticed:</span> same pattern in gift-card code — flagged, not changed</p>
+          <div class="terminal-body">
+            <p><span class="ln">1</span><span class="key">What was broken:</span> checkout crashed when a coupon was removed</p>
+            <p><span class="ln">2</span><span class="key">Root cause:</span> null value reached the discount calculator</p>
+            <p><span class="ln">3</span><span class="key">What changed:</span> guard clause + regression test (PR #128)</p>
+            <p><span class="ln">4</span><span class="key">How I tested:</span> new test fails before the fix, passes after</p>
+            <p><span class="ln">5</span><span class="key">Also noticed:</span> same pattern in gift-card code — flagged, not changed</p>
           </div>
-          <div class="summary-foot"><b>Short, specific, forwardable.</b> Paste it into Slack, send it to your boss, or hand it to the next developer — they'll know exactly what happened.</div>
+          <div class="terminal-foot"><b>Short, specific, forwardable.</b> Paste it into Slack, send it to your boss, or hand it to the next developer — they'll know exactly what happened.</div>
         </div>
       </div>
     </section>
@@ -308,20 +295,20 @@
           <h2>Senior backend developer. Root-cause person.</h2>
           <p>I'm <strong data-site-text="name">Sholihin</strong>, a senior backend developer from Indonesia. I've built and maintained web applications with PHP, Laravel, MySQL, Node.js and Vue — and the part I enjoy most has always been the same: finding out why something broke, then making it work properly again.</p>
           <p>I don't guess, and I don't patch symptoms. A bug is a puzzle with a real answer. My job is to find that answer, fix it cleanly, and leave a test behind so it doesn't come back next week.</p>
-          <p>I work on client projects in focused evening blocks (WIB, UTC+7) — which lines up with mornings in Europe and evenings in the US. While your job is open you'll hear from me at least once a day, even if the update is just “still digging”.</p>
+          <p>I work on client projects in focused evening blocks (WIB, UTC+7) — afternoons in Europe and mornings in the US. While your job is open you'll hear from me at least once a day, even if the update is just “still digging”.</p>
           <p class="sig"><b>— <span data-site-text="name">Sholihin</span></b><br><span data-site-text="location">Indonesia</span> · <span data-site-text="timezone">WIB (UTC+7)</span></p>
         </div>
 
-        <aside class="stack-card" data-reveal aria-label="Tech stack">
+        <aside class="stack" data-reveal aria-label="Tech stack">
           <div class="stack-group">
             <div class="stack-label">Day-to-day stack</div>
-            <div class="tech">
+            <div class="chips">
               <span class="core">PHP</span><span class="core">Laravel</span><span class="core">MySQL</span><span class="core">Node.js</span><span class="core">JavaScript</span><span class="core">Vue.js</span><span class="core">HTML</span><span class="core">CSS</span>
             </div>
           </div>
           <div class="stack-group">
             <div class="stack-label">Also comfortable with</div>
-            <div class="tech">
+            <div class="chips">
               <span>REST APIs</span><span>Webhooks &amp; callbacks</span><span>Queues &amp; background jobs</span><span>Git</span><span>Linux server basics</span>
             </div>
           </div>
@@ -331,13 +318,12 @@
     </section>
 
     <!-- =====================================================================
-         CASE STUDIES (sengaja masih dikomentari)
-         Buka komentar blok di bawah INI setelah demo repo #1 (Laravel, F1-1)
-         dan demo #2 (Node.js, F1-4) selesai dibuat, lalu ganti angka
-         contoh dengan hasil ukur yang benar-benar terjadi.
-         Jangan pasang angka karangan. Saat blok ini dibuka, tambahkan juga
-         link "Case studies" di <nav class="site-nav"> dan di footer.
-         =====================================================================
+         CASE STUDIES — sengaja belum ditampilkan.
+         Buka bagian ini setelah demo repo #1 (Laravel, F1-1) dan demo #2
+         (Node.js, F1-4) benar-benar dibuat. Saat itu, ganti contoh di bawah
+         dengan hasil ukur yang nyata dan tambahkan link "Case studies" di
+         <nav class="nav"> serta di footer. Jangan pasang angka karangan.
+
     <section class="section" id="case-studies">
       <div class="wrap">
         <div class="section-head" data-reveal>
@@ -345,25 +331,10 @@
           <h2>Same bug pattern. Reproducible before and after.</h2>
           <p class="lead">Two public demos with a <code>broken</code> branch and a <code>fix</code> branch. Clone them, see the bug for yourself, then see the fix and the test that proves it.</p>
         </div>
-        <div class="case-grid" data-reveal>
-          <article class="case-card">
-            <span class="case-tag">Laravel · Performance</span>
-            <h3>Laravel N+1 query: 3.2s down to 0.2s</h3>
-            <p><strong>Symptom:</strong> the customers list got slower every month as data grew. <strong>Root cause:</strong> one extra query per row inside the Blade loop. <strong>Fix:</strong> eager loading plus an index, covered by a query-count test.</p>
-            <div class="case-metrics"><span>3.2s → 0.2s</span><span>481 → 2 queries</span><span>branch: broken / fix</span></div>
-            <a href="https://github.com/USERNAME/REPO-1" target="_blank" rel="noopener">See the repo &amp; reproduction steps →</a>
-          </article>
-          <article class="case-card">
-            <span class="case-tag">Node.js · Reliability</span>
-            <h3>Node.js API memory leak: stable over 24 hours</h3>
-            <p><strong>Symptom:</strong> the API restarted itself every few hours. <strong>Root cause:</strong> an export stream that was never closed. <strong>Fix:</strong> close it in a finally block and add a memory regression check.</p>
-            <div class="case-metrics"><span>memory stable over 24h</span><span>0 restarts</span><span>branch: broken / fix</span></div>
-            <a href="https://github.com/USERNAME/REPO-2" target="_blank" rel="noopener">See the repo &amp; reproduction steps →</a>
-          </article>
-        </div>
+        ...
       </div>
     </section>
-    -->
+         ===================================================================== -->
 
     <!-- ===================== 04 PRICING ===================== -->
     <section class="section" id="pricing">
@@ -374,54 +345,75 @@
           <p class="lead">Every bug is a little different, so these are starting points. You get a fixed quote after I've seen the problem — and if it turns out to be smaller than expected, the quote goes down.</p>
         </div>
 
-        <div class="price-grid" data-reveal>
-          <article class="price-card">
-            <span class="price-tag">Small fix</span>
-            <h3>One clear bug</h3>
-            <p class="price-desc">An error on a page or endpoint, a wrong calculation, a validation hole, a bit of code that misbehaves.</p>
-            <div class="price-amount"><span class="num">from $95</span><span class="unit">fixed price</span></div>
-            <ul class="price-list">
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Root-cause message before any code changes</span></li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Fix in a separate branch, with a regression test</span></li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>5-line plain-English summary you can forward</span></li>
-            </ul>
-            <p class="price-foot">1–2 days after I can reproduce it.</p>
+        <div class="plans" data-reveal>
+          <article class="plan">
+            <div class="plan-info">
+              <span class="plan-tag">Small fix</span>
+              <h3>One clear bug</h3>
+              <p>An error on a page or endpoint, a wrong calculation, a validation hole, a bit of code that misbehaves.</p>
+            </div>
+            <div class="plan-price">
+              <span class="num">from $95</span>
+              <span class="unit">fixed price</span>
+            </div>
+            <div class="plan-detail">
+              <ul class="ticks">
+                <li>Root-cause message before any code changes</li>
+                <li>Fix in a separate branch, with a regression test</li>
+                <li>5-line plain-English summary you can forward</li>
+              </ul>
+              <p class="plan-foot">1–2 days after I can reproduce it.</p>
+            </div>
           </article>
 
-          <article class="price-card featured">
-            <span class="price-badge">Production down?</span>
-            <span class="price-tag">Production bug · urgent</span>
-            <h3>Something is down</h3>
-            <p class="price-desc">Errors in production, checkout failing, an API returning 500s. First we stop the bleeding, then we fix the cause.</p>
-            <div class="price-amount"><span class="num">$25–30</span><span class="unit">/ hour</span></div>
-            <p class="price-alt">or $150–300 fixed for the whole issue</p>
-            <ul class="price-list">
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Triage the same evening (WIB) whenever possible</span></li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Quick safe fix first, root cause second</span></li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Clear plan before any bigger change</span></li>
-            </ul>
-            <p class="price-foot">For: “it worked yesterday and now customers can't pay.”</p>
+          <article class="plan featured">
+            <div class="plan-info">
+              <span class="plan-badge">Production down?</span>
+              <span class="plan-tag">Production bug · urgent</span>
+              <h3>Something is down</h3>
+              <p>Errors in production, checkout failing, an API returning 500s. First we stop the bleeding, then we fix the cause.</p>
+            </div>
+            <div class="plan-price">
+              <span class="num">$25–30</span>
+              <span class="unit">/ hour</span>
+              <span class="alt">or $150–300 fixed for the whole issue</span>
+            </div>
+            <div class="plan-detail">
+              <ul class="ticks">
+                <li>Triage the same evening (WIB) whenever possible</li>
+                <li>Quick safe fix first, root cause second</li>
+                <li>Clear plan before any bigger change</li>
+              </ul>
+              <p class="plan-foot">For: “it worked yesterday and now customers can't pay.”</p>
+            </div>
           </article>
 
-          <article class="price-card">
-            <span class="price-tag">Audit + care plan</span>
-            <h3>Audit &amp; Bug Watch</h3>
-            <p class="price-desc">A calm look at an app that “mostly works” but keeps throwing surprises — plus someone to call when it does.</p>
-            <div class="price-amount"><span class="num">from $150</span><span class="unit">one-time audit</span></div>
-            <p class="price-alt">+ Bug Watch retainer from $300 / month</p>
-            <ul class="price-list">
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Bug sources ranked by impact</span></li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Up to 5 concrete fixes with tests</span></li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Written summary of what to watch next</span></li>
-              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Retainer is month-to-month — cancel anytime</span></li>
-            </ul>
-            <p class="price-foot">For: recurring random bugs and nobody to call.</p>
+          <article class="plan">
+            <div class="plan-info">
+              <span class="plan-tag">Audit + care plan</span>
+              <h3>Audit &amp; Bug Watch</h3>
+              <p>A calm look at an app that “mostly works” but keeps throwing surprises — plus someone to call when it does.</p>
+            </div>
+            <div class="plan-price">
+              <span class="num">from $150</span>
+              <span class="unit">one-time audit</span>
+              <span class="alt">+ Bug Watch retainer from $300 / month</span>
+            </div>
+            <div class="plan-detail">
+              <ul class="ticks">
+                <li>Bug sources ranked by impact</li>
+                <li>Up to 5 concrete fixes with tests</li>
+                <li>Written summary of what to watch next</li>
+                <li>Retainer is month-to-month — cancel anytime</li>
+              </ul>
+              <p class="plan-foot">For: recurring random bugs and nobody to call.</p>
+            </div>
           </article>
         </div>
 
-        <p class="price-fine" data-reveal><strong>How quoting works:</strong> send me the error and (if you can) access to the code. I reply with the cause, the fixed price, and the timeline. Smaller than expected? The quote goes down. Bigger? I tell you before doing more work. Payment in milestones — for first jobs, 50% to start and 50% on delivery is fine.</p>
+        <p class="fine" data-reveal><strong>How quoting works:</strong> send me the error and (if you can) access to the code. I reply with the cause, the fixed price, and the timeline. Smaller than expected? The quote goes down. Bigger? I tell you before doing more work. Payment in milestones — for first jobs, 50% to start and 50% on delivery is fine.</p>
 
-        <div class="local-note" data-reveal>
+        <div class="local" data-reveal>
           <span class="local-flag">KLIEN INDONESIA</span>
           <p><strong>Santai, bisa ngobrol pakai Bahasa Indonesia.</strong> Perbaikan bug website/aplikasi (Laravel, PHP, Node.js) mulai <strong>Rp300–750 ribu</strong> per bug. Ceritakan masalahnya lewat <a data-site-link="email" href="mailto:mohamad.sholihin.it@gmail.com?subject=Bug%20fix%20request">email</a><span data-requires="whatsapp" hidden> atau <a data-site-link="whatsapp" data-requires="whatsapp" target="_blank" rel="noopener" hidden>WhatsApp</a></span>.</p>
         </div>
@@ -485,20 +477,20 @@
     </section>
 
     <!-- ===================== 06 CONTACT ===================== -->
-    <section class="band-dark contact" id="contact">
+    <section class="contact" id="contact">
       <div class="wrap contact-grid">
         <div data-reveal>
-          <p class="eyebrow eyebrow-light">06 — Contact</p>
+          <p class="eyebrow">06 — Contact</p>
           <h2>Tell me what's <em>broken.</em></h2>
           <p class="lead">Send me a short message and I'll reply within 12 hours with what I think the cause is, a price, and the next step. No call required, no commitment.</p>
 
           <div class="contact-actions">
-            <a class="btn btn-amber" data-site-link="email" href="mailto:mohamad.sholihin.it@gmail.com?subject=Bug%20fix%20request">
+            <a class="btn btn-lime" data-site-link="email" href="mailto:mohamad.sholihin.it@gmail.com?subject=Bug%20fix%20request">
               Email me about your bug
               <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </a>
-            <a class="btn btn-light-ghost" data-site-link="whatsapp" data-requires="whatsapp" target="_blank" rel="noopener" hidden>WhatsApp</a>
-            <button class="btn btn-light-ghost" type="button" data-copy-email>Copy email address</button>
+            <a class="btn btn-ghost" data-site-link="whatsapp" data-requires="whatsapp" target="_blank" rel="noopener" hidden>WhatsApp</a>
+            <button class="btn btn-ghost" type="button" data-copy-email>Copy email address</button>
           </div>
 
           <div class="contact-meta">
@@ -508,7 +500,7 @@
           </div>
         </div>
 
-        <aside class="send-card" data-reveal aria-label="What to include in your message">
+        <aside class="send" data-reveal aria-label="What to include in your message">
           <div class="send-label">What to send</div>
           <ol class="send-list">
             <li><div><strong>What the app is built with</strong><span>Laravel, PHP, Node.js — or “not sure”, that's fine.</span></div></li>
@@ -522,22 +514,22 @@
   </main>
 
   <!-- ===================== FOOTER ===================== -->
-  <footer class="site-footer">
+  <footer class="footer">
     <div class="wrap">
       <div class="footer-inner">
         <a class="footer-brand" href="#top">
           <svg viewBox="0 0 64 64" aria-hidden="true">
-            <rect x="2" y="2" width="60" height="60" rx="15" fill="#12171d"/>
-            <rect x="2" y="2" width="60" height="60" rx="15" fill="none" stroke="#2b3540" stroke-width="1.5"/>
-            <g fill="none" stroke="#ffd479" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="60" height="60" rx="15" fill="#0a101c"/>
+            <rect x="2" y="2" width="60" height="60" rx="15" fill="none" stroke="#2a3b58" stroke-width="1.5"/>
+            <g fill="none" stroke="#b9f26b" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
               <ellipse cx="32" cy="37" rx="10" ry="12.5"/>
               <path d="M32 24.5v25"/>
               <path d="M23 32l-8-5M41 32l8-5M21.5 41l-8 3M42.5 41l8 3M25 48.5l-5 6M39 48.5l5 6"/>
               <path d="M28 21.5l-3.5-7M36 21.5l3.5-7"/>
               <path d="M14 18l8 4.5M50 18l-8 4.5" opacity=".55"/>
             </g>
-            <circle cx="45" cy="45" r="8.5" fill="#12171d" stroke="#ffd479" stroke-width="2.6"/>
-            <path d="M41 45.2l2.8 2.8 5-5.4" fill="none" stroke="#ffd479" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="45" cy="45" r="8.5" fill="#0a101c" stroke="#b9f26b" stroke-width="2.6"/>
+            <path d="M41 45.2l2.8 2.8 5-5.4" fill="none" stroke="#b9f26b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
           <span><span data-site-text="name">Sholihin</span> — bug fixer for Laravel, PHP &amp; Node.js</span>
         </a>
@@ -560,6 +552,6 @@
   </footer>
 
   <script src="assets/js/config.js"></script>
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/bengkel.js"></script>
 </body>
 </html>

@@ -2,8 +2,11 @@
 
 Halaman portofolio statis untuk dipasang **gratis** di GitHub Pages:
 
-- **English:** `https://sholihin.github.io` (template editorial, hangat — untuk pasar internasional)
-- **Bahasa Indonesia:** `https://sholihin.github.io/id/` (template "bengkel kode", gelap — untuk klien lokal & biar kamu gampang membaca isinya)
+- **English:** `https://sholihin.github.io/`
+- **Bahasa Indonesia:** `https://sholihin.github.io/id/`
+
+Keduanya memakai satu template "bengkel kode" yang sama — lengkap dengan **pilihan bahasa (ID / EN)**
+dan **mode malam / siang**.
 
 Tanpa server, tanpa database, tanpa framework, tanpa CDN, tanpa Google Fonts,
 tanpa analytics. Semua file ada di folder ini. Biaya: **Rp0**.
@@ -22,8 +25,9 @@ Buka `assets/js/config.js`, isi:
 | `linkedin` | Opsional. Kosongkan kalau belum ada |
 | `github` | Sudah diisi `https://github.com/sholihin` — kosongkan `""` kalau tidak mau ditampilkan |
 
-Link `mailto:` sudah otomatis membawa subjek + kerangka pesan ("What I need fixed…"),
-jadi klien cuma perlu mengisi. Tombol **Copy email address** menyalin alamat email.
+Link `mailto:` sudah otomatis membawa subjek + kerangka pesan, jadi klien cuma perlu mengisi.
+Subjeknya `Bug fix request` di versi English dan `Lapor bug` di versi Indonesia; kerangka pesannya
+ikut bahasa halaman. Tombol **Copy email address** / **Salin alamat email** menyalin alamat email.
 
 > Di `index.html` dan `id/index.html` masing-masing ada 6 link email cadangan (`mailto:mohamad.sholihin.it@gmail.com...`)
 > untuk pengunjung yang mematikan JavaScript. Kalau nanti kamu mengganti email, ganti juga alamat itu
@@ -69,27 +73,30 @@ tidak ada yang di-push otomatis dari sini.)
 ## 3. Cek setelah online
 
 - Buka di HP juga — tampilan mobile sudah diuji di lebar 390px dan 320px.
+- Coba tombol **ID | EN** di header: harus pindah antara `/` dan `/id/` dengan isi yang benar.
+- Coba tombol mode **malam / siang** (ikon matahari/bulan): warna berubah, dan pilihan itu tetap kepakai setelah refresh atau pindah bahasa.
 - Klik semua tombol: email (harus terbuka aplikasi email dengan kerangka pesan), WhatsApp (kalau diisi), LinkedIn/GitHub (kalau diisi), Copy email.
 - Tambahkan URL-nya di profil LinkedIn, bio, dan portofolio Upwork/Freelancer/Fiverr.
 - Pastikan email di `config.js` benar. Ini kesalahan paling gampang terjadi sebelum publish.
 
 ---
 
-## 4. Bagian case study (masih dikomentari)
+## 4. Bagian case study (belum ditampilkan)
 
-Di `index.html`, blok `<section id="case-studies">` sengaja **dikomentari** (`<!-- ... -->`)
-karena demo repo #1 (Laravel, F1-1) dan #2 (Node.js, F1-4) belum dibuat. Halaman belum
-mengklaim case study yang belum ada — ini disengaja, jangan pasang angka karangan.
+Di `index.html` dan `id/index.html` (antara bagian About dan Pricing) ada komentar penanda `CASE STUDIES` — section-nya
+sengaja **belum ditampilkan** karena demo repo #1 (Laravel, F1-1) dan #2 (Node.js, F1-4) belum dibuat.
+Halaman belum mengklaim case study yang belum ada — ini disengaja, jangan pasang angka karangan.
 
 Setelah kedua demo selesai dan angkanya nyata:
 
-1. Buka komentar blok `case-studies` di `index.html`, ganti angka contoh (3.2s → 0.2s, dll.)
-   dengan hasil ukur kamu, dan ganti `USERNAME/REPO-1` / `USERNAME/REPO-2` dengan repo asli.
-2. Tambahkan link `Case studies` di `<nav class="site-nav">` dan di footer.
-3. Commit/upload ulang.
+1. Buat `<section class="section" id="case-studies">` di `index.html` (dan versi Indonesianya di
+   `id/index.html` kalau mau dua bahasa) berisi hanya hasil ukur yang benar-benar terjadi.
+2. Ganti `USERNAME/REPO-1` / `USERNAME/REPO-2` dengan repo asli.
+3. Tambahkan link `Case studies` di `<nav class="nav">` dan di footer.
+4. Commit/upload ulang.
 
-Section "What I fix", "How I work" (contoh handover), dan tiket contoh di hero aman dipakai
-sekarang: tiket diberi label **"Example ticket"** dan **"Examples, not client work"**.
+Section "What I fix", "How I work" (contoh handover), dan papan servis di hero aman dipakai sekarang:
+tiket diberi label **"Example ticket"** / **"Contoh tiket"** dan **"not client work"** / **"bukan hasil kerja klien"**.
 
 ---
 
@@ -98,10 +105,13 @@ sekarang: tiket diberi label **"Example ticket"** dan **"Examples, not client wo
 ```bash
 cd "/home/mohamad/Documents/Default Project/portfolio"
 python3 -m http.server 8790 --bind 127.0.0.1
-# buka http://127.0.0.1:8790
+# English:          http://127.0.0.1:8790/
+# Bahasa Indonesia: http://127.0.0.1:8790/id/
 ```
 
-File statis juga bisa dibuka langsung dengan klik dua kali `index.html`.
+File statis juga bisa dibuka langsung dengan klik dua kali `index.html` / `id/index.html`.
+Lewat server lokal lebih disarankan supaya pilihan tema dan tombol salin email berjalan sama
+seperti di GitHub Pages.
 
 ---
 
@@ -115,57 +125,65 @@ Tidak perlu build, tidak ada `npm install`.
 
 ---
 
-## 7. Dua versi: English & Bahasa Indonesia
+## 7. Bahasa & tema (dua halaman, satu template)
 
 | | English (`/`) | Bahasa Indonesia (`/id/`) |
 |---|---|---|
-| Template | Editorial hangat (kertas krem, aksen amber), tiket contoh berputar | "Bengkel kode" gelap (navy, aksen lime), papan servis statis, terminal ringkasan |
-| Untuk | Klien internasional (Freelancer/Fiverr/Contra/Upwork) | Klien lokal & kamu sendiri supaya paham isinya |
-| Bahasa | Inggris sederhana + 1 catatan lokal | Indonesia santai-profesional |
-| Isi | Sama: 6 jenis bug, cara kerja, tentang & stack, harga, FAQ, kontak | Sama, diterjemahkan + disesuaikan |
-| File | `index.html`, `assets/css/style.css`, `assets/js/main.js` | `id/index.html`, `id/style.css`, `id/app.js` |
+| Bahasa | `lang="en"`, teks Inggris + 1 catatan lokal untuk klien Indonesia | `lang="id"`, teks Indonesia |
+| Template | "Bengkel kode" (sama) | "Bengkel kode" (sama) |
+| File | `index.html` | `id/index.html` |
+| Subjek email | `Bug fix request` | `Lapor bug` |
+| Tombol salin | `Copied: ...` | `Tersalin: ...` |
+| Tombol kembali ke atas | `Back to top ↑` | `Kembali ke atas ↑` |
 
-- Kedua versi memakai **satu sumber data**: `assets/js/config.js` (nama, email, WhatsApp, LinkedIn, GitHub).
+- **Pindah bahasa:** tombol `ID | EN` di header (sebelah tombol tema), plus link silang di footer.
+  Bahasa aktif ditandai dengan blok warna aksen.
+- **Mode malam / siang:** tombol ikon matahari/bulan di header. Default **mode malam**. Pilihan
+  disimpan di `localStorage` browser dengan nama `sholihin-theme`, jadi tetap kepakai saat refresh,
+  pindah bahasa, atau balik lagi. Tidak ada cookie dan tidak ada yang dikirim ke server.
+- **Satu sumber data:** `assets/js/config.js` (nama, email, WhatsApp, LinkedIn, GitHub) dipakai kedua halaman.
   Ganti di situ, kedua halaman ikut berubah.
-- Di footer masing-masing ada link ke versi satunya (`Bahasa Indonesia` ↔ `English version`).
-- Email di halaman `/id/` memakai subjek **"Lapor bug"** dan kerangka pesan Bahasa Indonesia.
+- **Satu style:** `assets/css/bengkel.css` mengatur kedua halaman dan kedua mode (variabel warna ada di
+  bagian atas file: `:root` untuk mode malam, `html[data-theme="light"]` untuk mode siang).
+  Terminal ringkasan tetap gelap di kedua mode karena itu blok "kode".
+- **Satu logika:** `assets/js/bengkel.js` membaca bahasa dari `<html lang>` lalu mengisi subjek/kerangka
+  email, teks tombol salin, WhatsApp, mode malam/siang, reveal saat scroll, dan bayangan header.
 - Harga & janji di kedua versi sama — kalau mengubah salah satu, samakan yang lain.
-- Halaman `/id/` juga belum menampilkan case study (sama seperti versi English) sampai demo repo F1-1/F1-4 nyata.
+- Belum ada case study di kedua versi sampai demo repo F1-1/F1-4 nyata.
+- Kalau mengganti atau menghapus file, jaga dua halaman tetap sinkron.
 
 ## 8. Isi halaman (bahasa Inggris sederhana)
 
 | Bagian | Isi |
 |---|---|
-| Hero | Headline + 3 tiket contoh (slow page / memory leak / 500 error) yang berputar otomatis |
+| Hero | Headline + papan servis statis berisi 3 tiket contoh (slow page / memory leak / 500 error), dilabeli contoh dan "bukan hasil kerja klien" |
 | Quick facts | Lokasi & zona waktu, first reply, fixed price, handover 5 baris |
 | 01 What I fix | 6 jenis masalah: N+1/lambat, 500/crash, Node.js/memory leak, MySQL, webhook/integrasi, Vue/JS |
-| 02 How I work | 4 langkah + contoh ringkasan 5 baris yang dikirim ke klien |
+| 02 How I work | 4 langkah + panel terminal berisi contoh ringkasan 5 baris yang dikirim ke klien |
 | 03 About & stack | Singkat, jujur ("fokus benerin, bukan bikin fitur baru") + daftar stack |
 | 04 Pricing | Mulai $95 fixed / $25–30 per jam / audit mulai $150 + retainer $300/bln; catatan klien Indonesia (Rp300–750 ribu) |
 | 05 FAQ | 6 pertanyaan yang biasanya ditanya klien |
 | 06 Contact | Tombol email, copy email, WhatsApp (opsional) + daftar 3 hal yang perlu dikirim |
 
-Halaman berbahasa Inggris (pasar Upwork/internasional), dengan satu catatan Bahasa Indonesia
-untuk klien lokal. Tidak ada klaim jumlah tahun pengalaman, klien, atau testimoni yang dikarang.
+Tidak ada klaim jumlah tahun pengalaman, klien, atau testimoni yang dikarang.
 
 ## 9. Struktur file
 
 ```
 portfolio/
-├── index.html            ← versi English
+├── index.html            ← English
 ├── README.md
 ├── .nojekyll             ← supaya GitHub Pages tidak memproses lewat Jekyll
 ├── assets/
-│   ├── css/style.css     ← style versi English
-│   ├── js/config.js      ← SATU sumber: nama, email, WhatsApp, LinkedIn, GitHub
-│   ├── js/main.js        ← interaksi versi English
+│   ├── css/bengkel.css   ← SATU style untuk kedua versi + mode malam/siang
+│   ├── js/config.js      ← SATU sumber data: nama, email, WhatsApp, LinkedIn, GitHub
+│   ├── js/bengkel.js     ← SATU logika: tema, bahasa, salin email, reveal, link opsional
 │   ├── fonts/            ← font lokal (tanpa Google Fonts), dipakai kedua versi
 │   └── img/favicon.svg
 └── id/
-    ├── index.html        ← versi Bahasa Indonesia (template lain)
-    ├── style.css
-    └── app.js
+    └── index.html        ← Bahasa Indonesia
 ```
 
-Privasi: tidak ada cookie, analytics, atau request ke server lain. Satu-satunya request
-eksternal terjadi kalau pengunjung mengklik link WhatsApp/LinkedIn/GitHub.
+Privasi: tidak ada cookie, analytics, atau request ke server lain. Satu-satunya penyimpanan di
+browser adalah `localStorage` untuk pilihan mode malam/siang. Request eksternal baru terjadi kalau
+pengunjung mengklik link WhatsApp/LinkedIn/GitHub.

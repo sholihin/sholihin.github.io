@@ -1,7 +1,7 @@
 /* ============================================================
    GANTI BAGIAN INI SAJA.
    Nama, email, dan link di seluruh halaman diisi otomatis
-   dari file ini (lihat assets/js/main.js).
+   dari file ini (lihat assets/js/bengkel.js).
 
    Setelah mengubah: simpan, lalu refresh browser (Ctrl+Shift+R).
    ============================================================ */

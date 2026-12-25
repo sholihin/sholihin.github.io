@@ -18,7 +18,11 @@
   <link rel="alternate" hreflang="id" href="https://sholihin.github.io/id/">
   <link rel="preload" href="../assets/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css">
+  <script>
+    /* Pasang tema tersimpan sebelum halaman dilukis, biar tidak berkedip. */
+    (function () { try { var t = localStorage.getItem("sholihin-theme"); if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t); } catch (e) {} })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/bengkel.css">
 </head>
 <body id="atas">
   <a class="skip-link" href="#konten">Langsung ke isi</a>
@@ -55,8 +59,15 @@
       </nav>
 
       <div class="topbar-actions">
-        <a class="lang" href="../" hreflang="en" lang="en" title="English version">EN</a>
-        <a class="btn btn-lime btn-sm" data-site-link="email" href="mailto:mohamad.sholihin.it@gmail.com?subject=Lapor%20bug">Ceritakan bug-nya</a>
+        <div class="lang-switch" role="group" aria-label="Bahasa / Language">
+          <span class="is-active" aria-current="true">ID</span>
+          <a href="../" hreflang="en" lang="en" title="English version">EN</a>
+        </div>
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="Ganti ke mode siang" title="Mode malam · klik untuk mode siang">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.6 12h2.2M19.2 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 14.6A8.4 8.4 0 0 1 9.4 3.8a8.4 8.4 0 1 0 10.8 10.8z"/></svg>
+        </button>
+        <a class="btn btn-lime btn-sm header-cta" data-site-link="email" href="mailto:mohamad.sholihin.it@gmail.com?subject=Lapor%20bug">Ceritakan bug-nya</a>
       </div>
     </div>
   </header>
@@ -139,7 +150,7 @@
         <div class="fact" role="listitem">
           <span class="fact-label">Lokasi</span>
           <strong>Indonesia · WIB (UTC+7)</strong>
-          <span class="fact-sub">Malam di sini pas dengan pagi di Eropa dan malam di Amerika.</span>
+          <span class="fact-sub">Malam di sini pas dengan siang di Eropa dan pagi di Amerika.</span>
         </div>
         <div class="fact" role="listitem">
           <span class="fact-label">Balasan pertama</span>
@@ -284,7 +295,7 @@
           <h2>Senior backend developer. Tukang cari akar masalah.</h2>
           <p>Saya <strong data-site-text="name">Sholihin</strong>, senior backend developer dari Indonesia. Saya sudah membangun dan merawat aplikasi web dengan PHP, Laravel, MySQL, Node.js, dan Vue — dan bagian yang paling saya nikmati selalu sama: mencari tahu kenapa sesuatu rusak, lalu bikin itu jalan dengan benar lagi.</p>
           <p>Saya nggak nebak, dan nggak cuma menambal gejala. Bug itu teka-teki yang ada jawabannya. Tugas saya menemukan jawabannya, memperbaiki dengan rapi, dan meninggalkan tes supaya bug-nya nggak balik minggu depan.</p>
-          <p>Saya kerjakan proyek klien di blok malam yang fokus (WIB, UTC+7) — pas dengan pagi di Eropa dan malam di Amerika. Selama pekerjaan Anda terbuka, Anda dapat kabar dari saya minimal sekali sehari, walaupun kabarnya cuma “masih saya telusuri”.</p>
+          <p>Saya kerjakan proyek klien di blok malam yang fokus (WIB, UTC+7) — pas dengan siang di Eropa dan pagi di Amerika Serikat. Selama pekerjaan Anda terbuka, Anda dapat kabar dari saya minimal sekali sehari, walaupun kabarnya cuma “masih saya telusuri”.</p>
           <p class="sig"><b>— <span data-site-text="name">Sholihin</span></b><br><span data-site-text="location">Indonesia</span> · <span data-site-text="timezone">WIB (UTC+7)</span></p>
         </div>
 
@@ -305,6 +316,14 @@
         </aside>
       </div>
     </section>
+
+    <!-- =====================================================================
+         CASE STUDIES — sengaja belum ditampilkan.
+         Buka bagian ini setelah demo repo #1 (Laravel, F1-1) dan demo #2
+         (Node.js, F1-4) benar-benar dibuat. Saat itu, isi hanya hasil ukur
+         yang nyata dan tambahkan link "Studi kasus" di <nav class="nav">
+         serta di footer. Jangan pasang angka karangan.
+         ===================================================================== -->
 
     <!-- ===================== 04 HARGA ===================== -->
     <section class="section section-tight" id="harga">
@@ -522,6 +541,6 @@
   </footer>
 
   <script src="../assets/js/config.js"></script>
-  <script src="app.js"></script>
+  <script src="../assets/js/bengkel.js"></script>
 </body>
 </html>
