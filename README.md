@@ -1,7 +1,9 @@
 # Portfolio GitHub Pages — Bug Fixer
 
-Halaman portofolio statis (1 halaman) untuk dipasang **gratis** di GitHub Pages:
-`https://sholihin.github.io`
+Halaman portofolio statis untuk dipasang **gratis** di GitHub Pages:
+
+- **English:** `https://sholihin.github.io` (template editorial, hangat — untuk pasar internasional)
+- **Bahasa Indonesia:** `https://sholihin.github.io/id/` (template "bengkel kode", gelap — untuk klien lokal & biar kamu gampang membaca isinya)
 
 Tanpa server, tanpa database, tanpa framework, tanpa CDN, tanpa Google Fonts,
 tanpa analytics. Semua file ada di folder ini. Biaya: **Rp0**.
@@ -23,10 +25,10 @@ Buka `assets/js/config.js`, isi:
 Link `mailto:` sudah otomatis membawa subjek + kerangka pesan ("What I need fixed…"),
 jadi klien cuma perlu mengisi. Tombol **Copy email address** menyalin alamat email.
 
-> Di `index.html` ada 6 link email cadangan (`mailto:mohamad.sholihin.it@gmail.com...`) untuk pengunjung
-> yang mematikan JavaScript. Kalau nanti kamu mengganti email, ganti juga alamat itu
-> (cari `mohamad.sholihin.it@gmail.com` di `index.html`). Kalau JavaScript aktif, link selalu diambil dari
-> `config.js`; link WhatsApp/LinkedIn/GitHub yang kosong otomatis disembunyikan.
+> Di `index.html` dan `id/index.html` masing-masing ada 6 link email cadangan (`mailto:mohamad.sholihin.it@gmail.com...`)
+> untuk pengunjung yang mematikan JavaScript. Kalau nanti kamu mengganti email, ganti juga alamat itu
+> (cari `mohamad.sholihin.it@gmail.com` di kedua file). Kalau JavaScript aktif, link selalu diambil dari
+> `config.js`; link WhatsApp/LinkedIn/GitHub yang kosong otomatis disembunyikan di kedua versi.
 
 > Setelah repo sudah di GitHub dan file diubah, jangan lupa commit/upload ulang.
 
@@ -40,8 +42,8 @@ jadi klien cuma perlu mengisi. Tombol **Copy email address** menyalin alamat ema
 2. Buat repository baru bernama **persis** `sholihin.github.io` (Public).
    Username GitHub-mu `sholihin`, jadi alamatnya jadi `https://sholihin.github.io`.
    (Kalau nama repo lain, alamatnya jadi `https://sholihin.github.io/<nama-repo>/` dan tetap gratis.)
-3. Di repo: **Add file → Upload files**. Drag **`index.html`** dan folder **`assets`** (beserta seluruh isinya) ke root repo, lalu **Commit changes**.
-   - Penting: `index.html` harus di root repo, bukan di dalam folder `portfolio/`.
+3. Di repo: **Add file → Upload files**. Drag **`index.html`**, folder **`assets`**, dan folder **`id`** (beserta seluruh isinya) ke root repo, lalu **Commit changes**.
+   - Penting: `index.html` harus di root repo, bukan di dalam folder `portfolio/`. Folder `id/` jadi alamat `/id/`.
 4. **Settings → Pages → Build and deployment**:
    - Source: `Deploy from a branch`
    - Branch: `main`, folder `/ (root)` → **Save**
@@ -113,7 +115,24 @@ Tidak perlu build, tidak ada `npm install`.
 
 ---
 
-## 7. Isi halaman (bahasa Inggris sederhana)
+## 7. Dua versi: English & Bahasa Indonesia
+
+| | English (`/`) | Bahasa Indonesia (`/id/`) |
+|---|---|---|
+| Template | Editorial hangat (kertas krem, aksen amber), tiket contoh berputar | "Bengkel kode" gelap (navy, aksen lime), papan servis statis, terminal ringkasan |
+| Untuk | Klien internasional (Freelancer/Fiverr/Contra/Upwork) | Klien lokal & kamu sendiri supaya paham isinya |
+| Bahasa | Inggris sederhana + 1 catatan lokal | Indonesia santai-profesional |
+| Isi | Sama: 6 jenis bug, cara kerja, tentang & stack, harga, FAQ, kontak | Sama, diterjemahkan + disesuaikan |
+| File | `index.html`, `assets/css/style.css`, `assets/js/main.js` | `id/index.html`, `id/style.css`, `id/app.js` |
+
+- Kedua versi memakai **satu sumber data**: `assets/js/config.js` (nama, email, WhatsApp, LinkedIn, GitHub).
+  Ganti di situ, kedua halaman ikut berubah.
+- Di footer masing-masing ada link ke versi satunya (`Bahasa Indonesia` ↔ `English version`).
+- Email di halaman `/id/` memakai subjek **"Lapor bug"** dan kerangka pesan Bahasa Indonesia.
+- Harga & janji di kedua versi sama — kalau mengubah salah satu, samakan yang lain.
+- Halaman `/id/` juga belum menampilkan case study (sama seperti versi English) sampai demo repo F1-1/F1-4 nyata.
+
+## 8. Isi halaman (bahasa Inggris sederhana)
 
 | Bagian | Isi |
 |---|---|
@@ -129,18 +148,23 @@ Tidak perlu build, tidak ada `npm install`.
 Halaman berbahasa Inggris (pasar Upwork/internasional), dengan satu catatan Bahasa Indonesia
 untuk klien lokal. Tidak ada klaim jumlah tahun pengalaman, klien, atau testimoni yang dikarang.
 
-## 8. Struktur file
+## 9. Struktur file
 
 ```
 portfolio/
-├── index.html
+├── index.html            ← versi English
 ├── README.md
-└── assets/
-    ├── css/style.css
-    ├── js/config.js      ← ganti nama, email, link di sini
-    ├── js/main.js
-    ├── fonts/            ← font lokal (tanpa Google Fonts)
-    └── img/favicon.svg
+├── .nojekyll             ← supaya GitHub Pages tidak memproses lewat Jekyll
+├── assets/
+│   ├── css/style.css     ← style versi English
+│   ├── js/config.js      ← SATU sumber: nama, email, WhatsApp, LinkedIn, GitHub
+│   ├── js/main.js        ← interaksi versi English
+│   ├── fonts/            ← font lokal (tanpa Google Fonts), dipakai kedua versi
+│   └── img/favicon.svg
+└── id/
+    ├── index.html        ← versi Bahasa Indonesia (template lain)
+    ├── style.css
+    └── app.js
 ```
 
 Privasi: tidak ada cookie, analytics, atau request ke server lain. Satu-satunya request

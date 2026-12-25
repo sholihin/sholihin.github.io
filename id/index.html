@@ -1,0 +1,527 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sholihin — Bug Fixer Laravel, PHP &amp; Node.js (Bahasa Indonesia)</title>
+  <meta name="description" content="Senior backend developer & bug fixer. Saya cari akar masalah di aplikasi Laravel, PHP, MySQL, dan Node.js, perbaiki dengan rapi, tambah tes, lalu jelaskan dengan bahasa yang gampang dipahami.">
+  <meta name="author" content="Sholihin">
+  <meta name="theme-color" content="#0a101c">
+  <meta name="google" content="notranslate">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sholihin — Bug Fixer Laravel, PHP &amp; Node.js">
+  <meta property="og:description" content="Aplikasi rusak? Saya cari akar masalahnya dan benerin dengan benar. Laravel, PHP, MySQL, Node.js. Harga tetap disepakati dulu, perbaikan dites, serah terima pakai bahasa manusia.">
+  <meta property="og:locale" content="id_ID">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" hreflang="en" href="https://sholihin.github.io/">
+  <link rel="alternate" hreflang="id" href="https://sholihin.github.io/id/">
+  <link rel="preload" href="../assets/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="atas">
+  <a class="skip-link" href="#konten">Langsung ke isi</a>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="topbar" data-header>
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#atas" aria-label="Sholihin — kembali ke atas">
+        <svg viewBox="0 0 64 64" aria-hidden="true">
+          <rect x="2" y="2" width="60" height="60" rx="15" fill="#0a101c"/>
+          <rect x="2" y="2" width="60" height="60" rx="15" fill="none" stroke="#2a3b58" stroke-width="1.5"/>
+          <g fill="none" stroke="#b9f26b" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+            <ellipse cx="32" cy="37" rx="10" ry="12.5"/>
+            <path d="M32 24.5v25"/>
+            <path d="M23 32l-8-5M41 32l8-5M21.5 41l-8 3M42.5 41l8 3M25 48.5l-5 6M39 48.5l5 6"/>
+            <path d="M28 21.5l-3.5-7M36 21.5l3.5-7"/>
+            <path d="M14 18l8 4.5M50 18l-8 4.5" opacity=".55"/>
+          </g>
+          <circle cx="45" cy="45" r="8.5" fill="#0a101c" stroke="#b9f26b" stroke-width="2.6"/>
+          <path d="M41 45.2l2.8 2.8 5-5.4" fill="none" stroke="#b9f26b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand-text">
+          <strong data-site-text="name">Sholihin</strong>
+          <span>bengkel bug</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Navigasi utama">
+        <a href="#benerin">Yang dibenerin</a>
+        <a href="#cara-kerja">Cara kerja</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#harga">Harga</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <a class="lang" href="../" hreflang="en" lang="en" title="English version">EN</a>
+        <a class="btn btn-lime btn-sm" data-site-link="email" href="mailto:mohamad.sholihin.it@gmail.com?subject=Lapor%20bug">Ceritakan bug-nya</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="konten">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Senior backend developer · Bug fixer · Indonesia</p>
+          <h1>Aplikasi rusak? Saya cari akar masalahnya, lalu <em class="hl">benerin.</em></h1>
+          <p class="hero-sub">Saya <strong data-site-text="name">Sholihin</strong>. Saya benerin bug di aplikasi <strong>Laravel, PHP, MySQL, dan Node.js</strong> — halaman lemot, error 500, memory leak, checkout gagal — dengan rapi, plus tes supaya bug yang sama nggak balik lagi. Semua saya jelaskan pakai bahasa yang gampang dipahami.</p>
+
+          <div class="hero-cta">
+            <a class="btn btn-lime" data-site-link="email" href="mailto:mohamad.sholihin.it@gmail.com?subject=Lapor%20bug">
+              Ceritakan bug-nya
+              <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="#cara-kerja">Lihat cara kerja</a>
+          </div>
+          <p class="hero-note"><span class="pulse" aria-hidden="true"></span> Dibalas dalam 12 jam · Kerja malam WIB (UTC+7)</p>
+        </div>
+
+        <!-- Papan servis: contoh tiket, bukan pekerjaan klien -->
+        <aside class="board" data-reveal aria-label="Contoh tiket bug dan cara saya memperbaikinya">
+          <div class="board-bar">
+            <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="board-file">papan-servis.md</span>
+            <span class="board-tag">CONTOH</span>
+          </div>
+
+          <article class="job">
+            <div class="job-meta">
+              <span class="chip chip-amber">Halaman lemot</span>
+              <span class="chip chip-plain">Laravel · MySQL</span>
+            </div>
+            <h2 class="job-title">Halaman “Pelanggan” butuh 6 detik untuk terbuka</h2>
+            <dl class="job-detail">
+              <div><dt>Akar masalah</dt><dd>Satu query ambil pelanggan, lalu satu query lagi jalan untuk tiap baris — 480 baris berarti 481 query untuk satu halaman.</dd></div>
+              <div><dt>Perbaikan</dt><dd>Eager loading relasinya, turun jadi 2 query, plus index di <code>orders.customer_id</code>.</dd></div>
+            </dl>
+            <div class="job-foot"><span class="ok">Selesai · tes ditambah</span><span class="job-note">Contoh tiket</span></div>
+          </article>
+
+          <article class="job">
+            <div class="job-meta">
+              <span class="chip chip-cyan">Memory leak</span>
+              <span class="chip chip-plain">Node.js · API</span>
+            </div>
+            <h2 class="job-title">API Node.js crash tiap beberapa jam</h2>
+            <dl class="job-detail">
+              <div><dt>Akar masalah</dt><dd>Tiap ekspor membuka stream dan nggak ada yang menutupnya. Memori naik terus sampai prosesnya mati dan restart — biasanya di saat paling nggak pas.</dd></div>
+              <div><dt>Perbaikan</dt><dd>Tutup stream di blok <code>finally</code>, tambah pengecekan memori 24 jam, dan sertakan tes regresi.</dd></div>
+            </dl>
+            <div class="job-foot"><span class="ok">Stabil · tes ditambah</span><span class="job-note">Contoh tiket</span></div>
+          </article>
+
+          <article class="job">
+            <div class="job-meta">
+              <span class="chip chip-red">Error 500</span>
+              <span class="chip chip-plain">Laravel · PHP</span>
+            </div>
+            <h2 class="job-title">Checkout error 500 saat kupon dihapus</h2>
+            <dl class="job-detail">
+              <div><dt>Akar masalah</dt><dd>Setelah dihapus, nilai <code>null</code> masih masuk ke kalkulator diskon yang butuh objek kupon. Nggak ada yang mengecek apakah kuponnya masih ada.</dd></div>
+              <div><dt>Perbaikan</dt><dd>Guard clause sebelum kalkulator, plus tes regresi yang mengikuti langkah reproduksi persis.</dd></div>
+            </dl>
+            <div class="job-foot"><span class="ok">Selesai · tes ditambah</span><span class="job-note">Contoh tiket</span></div>
+          </article>
+
+          <p class="board-foot">Ini contoh tiket untuk menunjukkan cara saya berpikir — <strong>bukan hasil kerja klien</strong>.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================== FAKTA SINGKAT ===================== -->
+    <div class="wrap">
+      <div class="facts" role="list" aria-label="Fakta singkat">
+        <div class="fact" role="listitem">
+          <span class="fact-label">Lokasi</span>
+          <strong>Indonesia · WIB (UTC+7)</strong>
+          <span class="fact-sub">Malam di sini pas dengan pagi di Eropa dan malam di Amerika.</span>
+        </div>
+        <div class="fact" role="listitem">
+          <span class="fact-label">Balasan pertama</span>
+          <strong>Dalam 12 jam</strong>
+          <span class="fact-sub">Biasanya lebih cepat. Update tiap hari selama pekerjaan jalan.</span>
+        </div>
+        <div class="fact" role="listitem">
+          <span class="fact-label">Harga</span>
+          <strong>Harga tetap, disepakati dulu</strong>
+          <span class="fact-sub">Anda tahu angkanya sebelum saya mulai. Nggak ada tagihan kejutan.</span>
+        </div>
+        <div class="fact" role="listitem">
+          <span class="fact-label">Serah terima</span>
+          <strong>Perbaikan + tes + ringkasan 5 baris</strong>
+          <span class="fact-sub">Biar Anda atau tim Anda tahu apa yang berubah dan kenapa.</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== 01 YANG DIBENERIN ===================== -->
+    <section class="section" id="benerin">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">01 — Yang saya benerin</p>
+          <h2>Bug yang bikin pelanggan kabur, atau bikin Anda nggak bisa tidur.</h2>
+          <p class="lead">Saya kerja di aplikasi yang sudah ada dan sedang bermasalah — bukan bikin aplikasi baru dari nol. Kalau masalah Anda ada di daftar ini, kemungkinan besar errornya sudah pernah saya temui.</p>
+        </div>
+
+        <div class="fix-list" data-reveal>
+          <article class="fix-item">
+            <span class="fix-num" aria-hidden="true">01</span>
+            <div>
+              <h3>Halaman lemot &amp; query N+1</h3>
+              <p>Halaman yang butuh beberapa detik untuk terbuka, query yang jalan ratusan kali, dashboard yang timeout makin banyak datanya.</p>
+              <p class="fix-sym"><b>Biasanya penyebabnya</b>N+1 query · index hilang · ekspor berat · cache salah</p>
+            </div>
+          </article>
+
+          <article class="fix-item">
+            <span class="fix-num" aria-hidden="true">02</span>
+            <div>
+              <h3>Error &amp; crash (500)</h3>
+              <p>Halaman atau endpoint yang gagal hanya untuk sebagian pengguna, sebagian data, atau setelah tanggal tertentu. Stack trace-nya nunjuk ke mana-mana tapi nggak jelas.</p>
+              <p class="fix-sym"><b>Biasanya penyebabnya</b>edge case · nilai null · validasi bolong · job gagal</p>
+            </div>
+          </article>
+
+          <article class="fix-item">
+            <span class="fix-num" aria-hidden="true">03</span>
+            <div>
+              <h3>API Node.js &amp; memory leak</h3>
+              <p>API yang makin lemot, nge-block, atau restart sendiri tiap beberapa jam. Memori naik terus sampai prosesnya mati.</p>
+              <p class="fix-sym"><b>Biasanya penyebabnya</b>stream nggak ditutup · event loop terblokir · error handling buruk · race condition</p>
+            </div>
+          </article>
+
+          <article class="fix-item">
+            <span class="fix-num" aria-hidden="true">04</span>
+            <div>
+              <h3>Database &amp; MySQL</h3>
+              <p>Data salah atau hilang, query lambat, deadlock, migrasi yang bikin production rusak. Sumber bug-nya sering ada di lapisan data.</p>
+              <p class="fix-sym"><b>Biasanya penyebabnya</b>analisis slow query · index · join · konsistensi data</p>
+            </div>
+          </article>
+
+          <article class="fix-item">
+            <span class="fix-num" aria-hidden="true">05</span>
+            <div>
+              <h3>Integrasi &amp; webhook</h3>
+              <p>Callback pembayaran yang hilang diam-diam, API pihak ketiga yang gagal, data dobel saat webhook masuk dua kali.</p>
+              <p class="fix-sym"><b>Biasanya penyebabnya</b>retry &amp; idempotensi · cek signature · timeout · logging</p>
+            </div>
+          </article>
+
+          <article class="fix-item">
+            <span class="fix-num" aria-hidden="true">06</span>
+            <div>
+              <h3>Front-end Vue &amp; JavaScript</h3>
+              <p>Form yang mengirim nilai salah, state yang nggak sinkron, tombol yang nggak ngapa-ngapain padahal API-nya baik-baik saja.</p>
+              <p class="fix-sym"><b>Biasanya penyebabnya</b>state Vue · form &amp; validasi · jembatan API · masalah build</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 02 CARA KERJA ===================== -->
+    <section class="band" id="cara-kerja">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">02 — Cara kerja</p>
+          <h2>Nggak nebak-nebak. Nggak bilang “harusnya udah jalan”.</h2>
+          <p class="lead">Perbaikan baru berguna kalau Anda paham apa yang terjadi. Setiap pekerjaan ikut empat langkah yang sama — baik bug kecil dengan harga tetap maupun maintenance sebulan.</p>
+        </div>
+
+        <ol class="steps" data-reveal>
+          <li class="step">
+            <span class="step-num">01</span>
+            <h3>Reproduksi dulu</h3>
+            <p>Sebelum menyentuh kode, saya reproduksi bug-nya dan pastikan pemicunya. Lalu Anda dapat pesan singkat: apa yang salah, apa yang akan saya ubah, dan kira-kira berapa lama.</p>
+          </li>
+          <li class="step">
+            <span class="step-num">02</span>
+            <h3>Cari akar masalahnya</h3>
+            <p>Saya telusuri sampai akar masalah, bukan berhenti di baris pertama yang kelihatan bersalah. Anda tahu apa yang sebenarnya rusak sebelum perbaikan ditulis.</p>
+          </li>
+          <li class="step">
+            <span class="step-num">03</span>
+            <h3>Perbaiki kecil, buktikan</h3>
+            <p>Perbaikan masuk di branch terpisah dengan diff yang fokus. Saya tambah tes yang gagal sebelum diperbaiki dan lulus sesudahnya, jadi bug yang sama nggak bisa balik diam-diam.</p>
+          </li>
+          <li class="step">
+            <span class="step-num">04</span>
+            <h3>Jelaskan pakai bahasa manusia</h3>
+            <p>Anda dapat ringkasan lima baris yang bisa diteruskan ke tim, atasan, atau developer berikutnya. Tanpa tumpukan istilah, tanpa “di komputer saya jalan”.</p>
+          </li>
+        </ol>
+
+        <div class="terminal" data-reveal>
+          <div class="terminal-bar">
+            <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="terminal-file">ringkasan-serahan.txt</span>
+            <span class="terminal-tag">contoh</span>
+          </div>
+          <div class="terminal-body">
+            <p><span class="ln">1</span><span class="key">Yang rusak:</span> checkout crash saat kupon dihapus</p>
+            <p><span class="ln">2</span><span class="key">Akar masalah:</span> nilai null masuk ke kalkulator diskon</p>
+            <p><span class="ln">3</span><span class="key">Yang diubah:</span> guard clause + tes regresi (PR #128)</p>
+            <p><span class="ln">4</span><span class="key">Cara saya tes:</span> tes baru gagal sebelum diperbaiki, lulus sesudahnya</p>
+            <p><span class="ln">5</span><span class="key">Catatan lain:</span> pola sama ada di kode gift-card — saya tandai, tidak diubah</p>
+          </div>
+          <div class="terminal-foot"><b>Singkat, spesifik, gampang diteruskan.</b> Tempel di Slack, kirim ke atasan, atau kasih ke developer berikutnya — mereka langsung tahu apa yang terjadi.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 03 TENTANG + STACK ===================== -->
+    <section class="section" id="tentang">
+      <div class="wrap about-grid">
+        <div class="about-copy" data-reveal>
+          <p class="eyebrow">03 — Tentang</p>
+          <h2>Senior backend developer. Tukang cari akar masalah.</h2>
+          <p>Saya <strong data-site-text="name">Sholihin</strong>, senior backend developer dari Indonesia. Saya sudah membangun dan merawat aplikasi web dengan PHP, Laravel, MySQL, Node.js, dan Vue — dan bagian yang paling saya nikmati selalu sama: mencari tahu kenapa sesuatu rusak, lalu bikin itu jalan dengan benar lagi.</p>
+          <p>Saya nggak nebak, dan nggak cuma menambal gejala. Bug itu teka-teki yang ada jawabannya. Tugas saya menemukan jawabannya, memperbaiki dengan rapi, dan meninggalkan tes supaya bug-nya nggak balik minggu depan.</p>
+          <p>Saya kerjakan proyek klien di blok malam yang fokus (WIB, UTC+7) — pas dengan pagi di Eropa dan malam di Amerika. Selama pekerjaan Anda terbuka, Anda dapat kabar dari saya minimal sekali sehari, walaupun kabarnya cuma “masih saya telusuri”.</p>
+          <p class="sig"><b>— <span data-site-text="name">Sholihin</span></b><br><span data-site-text="location">Indonesia</span> · <span data-site-text="timezone">WIB (UTC+7)</span></p>
+        </div>
+
+        <aside class="stack" data-reveal aria-label="Stack teknologi">
+          <div class="stack-group">
+            <div class="stack-label">Stack sehari-hari</div>
+            <div class="chips">
+              <span class="core">PHP</span><span class="core">Laravel</span><span class="core">MySQL</span><span class="core">Node.js</span><span class="core">JavaScript</span><span class="core">Vue.js</span><span class="core">HTML</span><span class="core">CSS</span>
+            </div>
+          </div>
+          <div class="stack-group">
+            <div class="stack-label">Juga nyaman dengan</div>
+            <div class="chips">
+              <span>REST API</span><span>Webhook &amp; callback</span><span>Queue &amp; background job</span><span>Git</span><span>Dasar server Linux</span>
+            </div>
+          </div>
+          <p class="stack-note"><strong>Jujur soal kecocokan:</strong> saya fokus memperbaiki aplikasi yang sudah ada, bukan membangun fitur baru dari nol. Kalau proyek Anda butuh yang lebih besar, saya bilang terus terang dari awal daripada belajar pakai anggaran Anda.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================== 04 HARGA ===================== -->
+    <section class="section section-tight" id="harga">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">04 — Harga</p>
+          <h2>Harga jelas. Nggak ada kejutan di tagihan.</h2>
+          <p class="lead">Tiap bug sedikit berbeda, jadi ini angka awal. Anda dapat penawaran harga tetap setelah saya lihat masalahnya — dan kalau ternyata lebih kecil dari perkiraan, harganya turun.</p>
+        </div>
+
+        <div class="plans" data-reveal>
+          <article class="plan">
+            <div class="plan-info">
+              <span class="plan-tag">Perbaikan kecil</span>
+              <h3>Satu bug yang jelas</h3>
+              <p>Error di satu halaman atau endpoint, hitungan yang salah, validasi bolong, kode yang berperilaku aneh.</p>
+            </div>
+            <div class="plan-price">
+              <span class="num">mulai $95</span>
+              <span class="unit">harga tetap</span>
+            </div>
+            <div class="plan-detail">
+              <ul class="ticks">
+                <li>Pesan akar masalah sebelum kode diubah</li>
+                <li>Perbaikan di branch terpisah + tes regresi</li>
+                <li>Ringkasan 5 baris yang gampang diteruskan</li>
+              </ul>
+              <p class="plan-foot">1–2 hari setelah saya bisa reproduksi.</p>
+            </div>
+          </article>
+
+          <article class="plan featured">
+            <div class="plan-info">
+              <span class="plan-badge">Sedang down?</span>
+              <span class="plan-tag">Bug production · urgent</span>
+              <h3>Sesuatu sedang mati</h3>
+              <p>Error di production, checkout gagal, API balikin 500. Pertama kita hentikan dulu pendarahannya, baru perbaiki penyebabnya.</p>
+            </div>
+            <div class="plan-price">
+              <span class="num">$25–30</span>
+              <span class="unit">/ jam</span>
+              <span class="alt">atau $150–300 harga tetap untuk seluruh masalah</span>
+            </div>
+            <div class="plan-detail">
+              <ul class="ticks">
+                <li>Triage di malam yang sama (WIB) kalau memungkinkan</li>
+                <li>Perbaikan aman cepat dulu, akar masalah menyusul</li>
+                <li>Rencana jelas sebelum perubahan besar</li>
+              </ul>
+              <p class="plan-foot">Untuk: “kemarin masih jalan, sekarang pelanggan nggak bisa bayar.”</p>
+            </div>
+          </article>
+
+          <article class="plan">
+            <div class="plan-info">
+              <span class="plan-tag">Audit + rencana perawatan</span>
+              <h3>Audit &amp; Bug Watch</h3>
+              <p>Pemeriksaan tenang untuk aplikasi yang “kebanyakan jalan” tapi sering bikin kejutan — plus orang yang bisa dihubungi saat kejutan itu datang.</p>
+            </div>
+            <div class="plan-price">
+              <span class="num">mulai $150</span>
+              <span class="unit">audit sekali jalan</span>
+              <span class="alt">+ retainer Bug Watch mulai $300 / bulan</span>
+            </div>
+            <div class="plan-detail">
+              <ul class="ticks">
+                <li>Sumber bug diurutkan berdasarkan dampak</li>
+                <li>Hingga 5 perbaikan konkret dengan tes</li>
+                <li>Ringkasan tertulis apa yang perlu diwaspadai</li>
+                <li>Retainer bulanan — bisa berhenti kapan saja</li>
+              </ul>
+              <p class="plan-foot">Untuk: bug random berulang dan nggak ada yang bisa dihubungi.</p>
+            </div>
+          </article>
+        </div>
+
+        <p class="fine" data-reveal><strong>Cara penawaran:</strong> kirim error-nya dan (kalau bisa) akses ke kode. Saya balas dengan penyebab, harga tetap, dan perkiraan waktu. Lebih kecil dari perkiraan? Harga turun. Lebih besar? Saya kabari dulu sebelum kerja lebih jauh. Pembayaran pakai milestone — untuk pekerjaan pertama, 50% di awal dan 50% saat selesai tidak masalah.</p>
+
+        <div class="local" data-reveal>
+          <span class="local-flag">KLIEN INDONESIA</span>
+          <p><strong>Santai, bisa ngobrol pakai Bahasa Indonesia.</strong> Perbaikan bug website/aplikasi (Laravel, PHP, Node.js) mulai <strong>Rp300–750 ribu</strong> per bug. Ceritakan masalahnya lewat <a data-site-link="email" href="mailto:mohamad.sholihin.it@gmail.com?subject=Lapor%20bug">email</a><span data-requires="whatsapp" hidden> atau <a data-site-link="whatsapp" data-requires="whatsapp" target="_blank" rel="noopener" hidden>WhatsApp</a></span>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 05 FAQ ===================== -->
+    <section class="section" id="faq">
+      <div class="wrap faq-grid">
+        <div class="faq-intro" data-reveal>
+          <p class="eyebrow">05 — FAQ</p>
+          <h2>Pertanyaan yang biasanya ditanya klien.</h2>
+          <p class="lead">Jawaban terus terang, biar Anda bisa memutuskan apakah saya orang yang tepat sebelum ngobrol. Ada pertanyaan lain? <a data-site-link="email" href="mailto:mohamad.sholihin.it@gmail.com?subject=Lapor%20bug">Tanya langsung</a>.</p>
+        </div>
+
+        <div class="faq-list" data-reveal>
+          <details class="faq-item" open>
+            <summary>Apa yang Anda butuhkan dari saya untuk mulai?</summary>
+            <div class="faq-a">
+              <p>Tiga hal: (1) akses ke kode — repo yang bisa saya clone atau URL staging; (2) pesan error yang persis, stack trace atau screenshot, plus langkah yang memicu bug-nya; (3) sejak kapan mulai terjadi dan apa yang berubah di sekitar waktu itu (deploy, update, impor data).</p>
+              <p>Kalau yang Anda punya cuma screenshot dan cerita, nggak masalah — saya akan bilang apa lagi yang saya butuhkan.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Seberapa cepat bisa mulai?</summary>
+            <div class="faq-a">
+              <p>Saya kerjakan proyek klien di malam hari, WIB (UTC+7), jadi “hari ini” artinya malam ini waktu saya. Bug kecil biasanya selesai dalam 1–2 hari setelah saya bisa reproduksi. Untuk masalah production, kirim error-nya — saya konfirmasi cepat apakah bisa mulai malam yang sama.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Saya nggak paham teknis. Saya bakal ngerti nggak apa yang Anda lakukan?</summary>
+            <div class="faq-a">
+              <p>Ya — itu bagian dari pekerjaan. Setiap perbaikan disertai ringkasan lima baris dalam bahasa yang gampang dipahami: apa yang rusak, kenapa, apa yang diubah, bagaimana saya mengetesnya, dan hal lain yang saya perhatikan. Tanpa tembok istilah. Kalau mau ngobrol singkat untuk membahasnya, bisa kita atur.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Bagaimana kalau penyebabnya nggak ketemu?</summary>
+            <div class="faq-a">
+              <p>Saya akan bilang sebelum saya menghabiskan waktu lebih dari yang kita sepakati. Untuk pekerjaan harga tetap, kalau “bug kecil” ternyata masalah desain yang lebih besar, saya jelaskan temuan saya dan kasih pilihan: perbaiki dengan benar, pecah jadi beberapa tahap, atau berhenti di sini dengan diagnosis tertulis. Nggak ada tagihan kejutan.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Harga tetap atau per jam?</summary>
+            <div class="faq-a">
+              <p>Terserah Anda. Bug kecil yang jelas paling enak pakai harga tetap (mulai $95). Masalah production yang urgent biasanya lebih cocok per jam ($25–30) atau harga tetap untuk seluruh insiden. Anda selalu tahu kita pakai yang mana sebelum saya mulai.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Apakah Anda juga bikin fitur baru?</summary>
+            <div class="faq-a">
+              <p>Jarang. Fokus saya memperbaiki aplikasi Laravel, PHP, MySQL, Node.js, dan Vue yang sudah ada. Kalau Anda butuh fitur baru, saya jujur apakah saya orang yang tepat — dan kalau bukan, saya bilang sebelum Anda keluar uang.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 06 KONTAK ===================== -->
+    <section class="contact" id="kontak">
+      <div class="wrap contact-grid">
+        <div data-reveal>
+          <p class="eyebrow">06 — Kontak</p>
+          <h2>Ceritakan apa yang <em>rusak.</em></h2>
+          <p class="lead">Kirim pesan singkat dan saya balas dalam 12 jam dengan dugaan penyebab, harga, dan langkah berikutnya. Nggak perlu telepon, nggak ada ikatan.</p>
+
+          <div class="contact-actions">
+            <a class="btn btn-lime" data-site-link="email" href="mailto:mohamad.sholihin.it@gmail.com?subject=Lapor%20bug">
+              Email soal bug Anda
+              <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-ghost" data-site-link="whatsapp" data-requires="whatsapp" target="_blank" rel="noopener" hidden>WhatsApp</a>
+            <button class="btn btn-ghost" type="button" data-copy-email>Salin alamat email</button>
+          </div>
+
+          <div class="contact-meta">
+            <span><i></i> <b data-email-text>email</b></span>
+            <span><i></i> Dibalas dalam 12 jam</span>
+            <span><i></i> <span data-site-text="timezone">WIB (UTC+7)</span></span>
+          </div>
+        </div>
+
+        <aside class="send" data-reveal aria-label="Apa yang perlu dikirim">
+          <div class="send-label">Yang perlu dikirim</div>
+          <ol class="send-list">
+            <li><div><strong>Aplikasinya dibangun pakai apa</strong><span>Laravel, PHP, Node.js — atau “nggak yakin”, nggak masalah.</span></div></li>
+            <li><div><strong>Yang terjadi vs yang seharusnya terjadi</strong><span>Satu–dua kalimat cukup. Screenshot membantu.</span></div></li>
+            <li><div><strong>Bukti yang Anda punya</strong><span>Pesan error, stack trace, atau screenshot — atau link repo / situs staging.</span></div></li>
+          </ol>
+          <p class="send-note">Nggak yakin apa yang berguna? Kirim yang ada saja. Sisanya saya tanyakan.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-inner">
+        <a class="footer-brand" href="#atas">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <rect x="2" y="2" width="60" height="60" rx="15" fill="#0a101c"/>
+            <rect x="2" y="2" width="60" height="60" rx="15" fill="none" stroke="#2a3b58" stroke-width="1.5"/>
+            <g fill="none" stroke="#b9f26b" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+              <ellipse cx="32" cy="37" rx="10" ry="12.5"/>
+              <path d="M32 24.5v25"/>
+              <path d="M23 32l-8-5M41 32l8-5M21.5 41l-8 3M42.5 41l8 3M25 48.5l-5 6M39 48.5l5 6"/>
+              <path d="M28 21.5l-3.5-7M36 21.5l3.5-7"/>
+              <path d="M14 18l8 4.5M50 18l-8 4.5" opacity=".55"/>
+            </g>
+            <circle cx="45" cy="45" r="8.5" fill="#0a101c" stroke="#b9f26b" stroke-width="2.6"/>
+            <path d="M41 45.2l2.8 2.8 5-5.4" fill="none" stroke="#b9f26b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span><span data-site-text="name">Sholihin</span> — bug fixer untuk Laravel, PHP &amp; Node.js</span>
+        </a>
+
+        <nav class="footer-links" aria-label="Footer">
+          <a data-site-link="email" href="mailto:mohamad.sholihin.it@gmail.com?subject=Lapor%20bug">Email</a>
+          <a data-site-link="whatsapp" data-requires="whatsapp" target="_blank" rel="noopener" hidden>WhatsApp</a>
+          <a data-site-link="linkedin" data-requires="linkedin" target="_blank" rel="noopener" hidden>LinkedIn</a>
+          <a data-site-link="github" data-requires="github" target="_blank" rel="noopener" hidden>GitHub</a>
+          <a href="../" hreflang="en" lang="en">English version</a>
+          <a href="#atas">Kembali ke atas ↑</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span data-site-text="year">2026</span> <span data-site-text="name">Sholihin</span>. Hak cipta dilindungi.</span>
+        <span>Situs statis · tanpa tracker · tanpa cookie · tanpa Google Fonts</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
